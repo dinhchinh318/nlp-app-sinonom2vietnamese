@@ -1,0 +1,34 @@
+./data_processed
+./eval_results
+./model_output
+data.csv
+./__pycache_
+
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+env/
+
+.ipynb_checkpoints/
+
+# model checkpoints lớn
+model_output/
+checkpoint-*/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# cache
+.cache/
+wandb/
+runs/
+
+# eval output có thể sinh lại
+eval_results/
+
+# OS
+.DS_Store
+Thumbs.db

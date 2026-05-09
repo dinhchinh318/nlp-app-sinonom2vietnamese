@@ -1,0 +1,54 @@
+{
+  "total_pairs": 54783,
+  "unique_source": 54783,
+  "unique_target": 53471,
+  "source_char_length": {
+    "min": 1.0,
+    "p25": 6.0,
+    "mean": 11.631,
+    "p50": 8.0,
+    "p75": 14.0,
+    "p95": 31.0,
+    "max": 119.0
+  },
+  "target_char_length": {
+    "min": 1.0,
+    "p25": 26.0,
+    "mean": 50.451,
+    "p50": 34.0,
+    "p75": 60.0,
+    "p95": 138.0,
+    "max": 509.0
+  },
+  "target_token_length": {
+    "min": 1.0,
+    "p25": 6.0,
+    "mean": 11.631,
+    "p50": 8.0,
+    "p75": 14.0,
+    "p95": 31.0,
+    "max": 119.0
+  },
+  "source_cjk_chars": {
+    "min": 1.0,
+    "p25": 6.0,
+    "mean": 11.385,
+    "p50": 8.0,
+    "p75": 14.0,
+    "p95": 31.0,
+    "max": 118.0
+  },
+  "split_sizes": {
+    "train": 43825,
+    "val": 5479,
+    "test": 5479
+  },
+  "cleaning": {
+    "raw_rows": 54848,
+    "after_non_empty": 54848,
+    "after_length_script_filter": 54784,
+    "after_pair_dedup": 54783,
+    "after_source_dedup": 54783,
+    "removed_total": 65
+  }
+}
