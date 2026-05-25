@@ -151,16 +151,3 @@ python app.py --model_dir model_output/best_model --share
 ```bash
 bash run_all.sh
 ```
-
-## 9. Gợi ý viết báo cáo
-
-Báo cáo nên có các mục:
-
-1. Giới thiệu bài toán Machine Translation Hán-Nôm → Hán-Việt.
-2. Mô tả dataset: số cặp câu, ví dụ dữ liệu, thống kê độ dài, cách làm sạch.
-3. Mô tả split: 80/10/10, stratified theo độ dài, tránh duplicate source giữa các split.
-4. Mô hình: Transformer Seq2Seq pretrained `Helsinki-NLP/opus-mt-zh-vi` và lý do chọn.
-5. Training setup: epochs, batch, gradient accumulation, learning rate, scheduler, early stopping.
-6. Evaluation: BLEU, ChrF, TER, METEOR, ExactMatch, CharAccuracy.
-7. Demo web: app Gradio.
-8. Hạn chế và hướng phát triển: thêm dữ liệu, thử NLLB/mBART, chuẩn hóa tên riêng, lọc nhiễu nâng cao.
